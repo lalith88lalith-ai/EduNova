@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EduNova - Sri Lankan O/L and A/L students' learning hub. Past papers, notes and knowledge in Sinhala, English and Tamil.">
+  <title>EduNova | Learn. Grow. Achieve.</title>
+  <style>
+    :root{--navy:#15345b;--blue:#2864b4;--pale:#eef4fc;--ink:#1c2b3d;--muted:#64748b;--line:#e3eaf3;--white:#fff;--mint:#dff5ed}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,"Noto Sans Sinhala","Noto Sans Tamil",sans-serif;color:var(--ink);background:#fbfcfe;line-height:1.55}
+    a{color:inherit;text-decoration:none}.container{width:min(1120px,92%);margin:auto}
+    header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+    .nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-size:25px;font-weight:800;letter-spacing:-.7px;color:var(--navy)}.brand span{color:var(--blue)}
+    nav{display:flex;align-items:center;gap:24px;font-size:14px;color:#40536c}nav a:hover{color:var(--blue)}
+    .lang{border:1px solid var(--line);border-radius:9px;padding:9px 11px;background:white;color:var(--navy);font-weight:600}
+    .hero{padding:72px 0 58px;background:linear-gradient(125deg,#eef4fc 0%,#f8fbff 60%,#e7f2ff 100%);overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:45px}
+    .eyebrow{display:inline-block;background:#dceafe;color:#24589b;padding:6px 12px;border-radius:30px;font-size:12px;font-weight:700;letter-spacing:.3px}
+    h1{font-size:clamp(38px,5vw,58px);line-height:1.12;letter-spacing:-1.7px;color:var(--navy);margin:18px 0}
+    .hero p{font-size:17px;color:#52657d;max-width:570px;margin:0 0 25px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-block;padding:12px 18px;border-radius:10px;font-weight:700;font-size:14px;border:1px solid var(--blue)}
+    .primary{background:var(--blue);color:white}.secondary{background:white;color:var(--blue)}
+    .hero-card{background:white;border:1px solid #e3ebf6;border-radius:20px;padding:24px;box-shadow:0 18px 45px #1e477015;transform:rotate(1deg)}
+    .hero-card h3{margin:0 0 16px;color:var(--navy);font-size:17px}.quick-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .quick{background:#f5f8fd;border-radius:13px;padding:17px 14px}.quick .emoji{font-size:25px}.quick strong{display:block;margin-top:7px;color:var(--navy);font-size:14px}.quick small{color:var(--muted)}
+    section{padding:55px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:24px}
+    h2{font-size:27px;color:var(--navy);margin:0 0 5px}.sub{margin:0;color:var(--muted);font-size:14px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:white;border:1px solid var(--line);border-radius:15px;padding:22px;transition:.2s}
+    .card:hover{transform:translateY(-3px);box-shadow:0 12px 28px #183b6410}
+    .icon{width:45px;height:45px;display:grid;place-items:center;background:var(--pale);border-radius:12px;font-size:23px;margin-bottom:14px}
+    .card h3{margin:0 0 7px;color:var(--navy);font-size:17px}.card p{margin:0;color:var(--muted);font-size:13px}
+    .card .more{display:inline-block;margin-top:16px;color:var(--blue);font-size:13px;font-weight:700}
+    .soft{background:#f3f7fc}.exam-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .exam{background:white;border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;justify-content:space-between;align-items:center;gap:15px}
+    .exam h3{color:var(--navy);margin:0 0 5px}.exam p{color:var(--muted);font-size:13px;margin:0}
+    .pill{background:var(--mint);color:#16704f;padding:6px 10px;border-radius:20px;font-size:11px;font-weight:700;white-space:nowrap}
+    .notice{margin-top:25px;background:#fff8e9;border:1px solid #f4e5bf;border-radius:12px;padding:14px 16px;color:#76551a;font-size:13px}
+    .footer{background:#102b4d;color:#d5e1ef;padding:35px 0}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.footer .brand{color:white}.footer p{font-size:12px;color:#b8c8da;margin:6px 0 0}
+    @media(max-width:760px){nav{display:none}.hero{padding:48px 0}.hero-grid{grid-template-columns:1fr;gap:30px}.hero-card{transform:none}.cards{grid-template-columns:1fr}.exam-grid{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}section{padding:42px 0}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="#">Edu<span>Nova</span></a>
+    <nav>
+      <a href="#study" data-si="අධ්‍යයනය" data-en="Study" data-ta="கற்றல்">අධ්‍යයනය</a>
+      <a href="#exams" data-si="විභාග" data-en="Exams" data-ta="பரீட்சைகள்">විභාග</a>
+      <a href="#knowledge" data-si="දැනුම" data-en="Knowledge" data-ta="அறிவு">දැනුම</a>
+      <a href="#about" data-si="අප ගැන" data-en="About" data-ta="எங்களைப் பற்றி">අප ගැන</a>
+    </nav>
+    <select class="lang" id="language" aria-label="Choose language">
+      <option value="si">සිංහල</option><option value="en">English</option><option value="ta">தமிழ்</option>
+    </select>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow" data-si="ශ්‍රී ලංකාවේ සිසුන් වෙනුවෙන්" data-en="MADE FOR SRI LANKAN STUDENTS" data-ta="இலங்கை மாணவர்களுக்காக">ශ්‍රී ලංකාවේ සිසුන් වෙනුවෙන්</span>
+        <h1 data-si="ඔබේ ඉගෙනුම් ගමනට නව ආරම්භයක්." data-en="A fresh start for your learning journey." data-ta="உங்கள் கற்றல் பயணத்திற்கு ஒரு புதிய தொடக்கம்.">ඔබේ ඉගෙනුම් ගමනට නව ආරම්භයක්.</h1>
+        <p data-si="O/L සහ A/L සාර්ථකව සූදානම් වීමට අවශ්‍ය ප්‍රශ්න පත්‍ර, සටහන් සහ දැනුම එකම තැනකින්." data-en="Find past papers, study notes and useful knowledge in one place to support your O/L and A/L journey." data-ta="O/L மற்றும் A/L தேர்வுகளுக்குத் தயாராக வினாத்தாள்கள், குறிப்புகள் மற்றும் பயனுள்ள அறிவை ஒரே இடத்தில் பெறுங்கள்.">O/L සහ A/L සාර්ථකව සූදානම් වීමට අවශ්‍ය ප්‍රශ්න පත්‍ර, සටහන් සහ දැනුම එකම තැනකින්.</p>
+        <div class="actions">
+          <a class="btn primary" href="#exams" data-si="ප්‍රශ්න පත්‍ර බලන්න" data-en="Explore past papers" data-ta="வினாத்தாள்களைப் பார்க்க">ප්‍රශ්න පත්‍ර බලන්න</a>
+          <a class="btn secondary" href="#study" data-si="සටහන් සොයන්න" data-en="Find study notes" data-ta="குறிப்புகளைத் தேட">සටහන් සොයන්න</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h3 data-si="EduNova තුළින් ඉගෙනගන්න" data-en="Explore EduNova" data-ta="EduNova-வில் கற்றுக்கொள்ளுங்கள்">EduNova තුළින් ඉගෙනගන්න</h3>
+        <div class="quick-grid">
+          <div class="quick"><span class="emoji">📄</span><strong data-si="Past Papers" data-en="Past Papers" data-ta="கடந்தகால வினாத்தாள்கள்">Past Papers</strong><small data-si="පුහුණුවන්න" data-en="Practice" data-ta="பயிற்சி செய்யுங்கள்">පුහුණුවන්න</small></div>
+          <div class="quick"><span class="emoji">📚</span><strong data-si="Study Notes" data-en="Study Notes" data-ta="படிப்புக் குறிப்புகள்">Study Notes</strong><small data-si="නැවත බලන්න" data-en="Revise" data-ta="மீள்பார்வை">නැවත බලන්න</small></div>
+          <div class="quick"><span class="emoji">🧠</span><strong data-si="Knowledge" data-en="Knowledge" data-ta="அறிவு">Knowledge</strong><small data-si="අලුත් දේ ඉගෙනගන්න" data-en="Discover more" data-ta="புதியவற்றைக் கற்றுக்கொள்ளுங்கள்">අලුත් දේ ඉගෙනගන්න</small></div>
+          <div class="quick"><span class="emoji">🎯</span><strong data-si="Exam Ready" data-en="Exam Ready" data-ta="தேர்வுக்குத் தயார்">Exam Ready</strong><small data-si="විශ්වාසයෙන් ඉදිරියට" data-en="Move forward" data-ta="நம்பிக்கையுடன் முன்னேறுங்கள்">විශ්වාසයෙන් ඉදිරියට</small></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section id="study">
+    <div class="container">
+      <div class="section-head"><div><h2 data-si="අධ්‍යයන සම්පත්" data-en="Study resources" data-ta="கற்றல் வளங்கள்">අධ්‍යයන සම්පත්</h2><p class="sub" data-si="ඔබේ ඉගෙනීමට අවශ්‍ය දේ පහසුවෙන් සොයාගන්න." data-en="Find the resources you need to study smarter." data-ta="சிறப்பாகக் கற்கத் தேவையான வளங்களை எளிதாகக் கண்டறியுங்கள்.">ඔබේ ඉගෙනීමට අවශ්‍ය දේ පහසුවෙන් සොයාගන්න.</p></div></div>
+      <div class="cards">
+        <article class="card"><div class="icon">📄</div><h3>Past Papers</h3><p data-si="පසුගිය වසරවල ප්‍රශ්න පත්‍ර සහ පිළිතුරු." data-en="Previous years' question papers and answers." data-ta="கடந்த ஆண்டுகளின் வினாத்தாள்கள் மற்றும் விடைகள்.">පසුගිය වසරවල ප්‍රශ්න පත්‍ර සහ පිළිතුරු.</p><a class="more" href="#exams" data-si="සොයන්න →" data-en="Explore →" data-ta="பார்க்க →">සොයන්න →</a></article>
+        <article class="card"><div class="icon">📝</div><h3>Study Notes</h3><p data-si="විෂය අනුව සකස් කළ සටහන් සහ සාරාංශ." data-en="Subject-based notes, summaries and revision guides." data-ta="பாடவாரியான குறிப்புகள், சுருக்கங்கள் மற்றும் மீள்பார்வை வழிகாட்டிகள்.">විෂය අනුව සකස් කළ සටහන් සහ සාරාංශ.</p><a class="more" href="#study" data-si="සටහන් බලන්න →" data-en="View notes →" data-ta="குறிப்புகளைப் பார்க்க →">සටහන් බලන්න →</a></article>
+        <article class="card" id="knowledge"><div class="icon">💡</div><h3 data-si="දැනුම් මධ්‍යස්ථානය" data-en="Knowledge hub" data-ta="அறிவு மையம்">දැනුම් මධ්‍යස්ථානය</h3><p data-si="තාක්ෂණය, AI, විද්‍යාව සහ ව්‍යාපාර පිළිබඳ සරල ලිපි." data-en="Easy-to-understand articles about technology, AI, science and business." data-ta="தொழில்நுட்பம், AI, அறிவியல் மற்றும் வணிகம் பற்றிய எளிய கட்டுரைகள்.">තාක්ෂණය, AI, විද්‍යාව සහ ව්‍යාපාර පිළිබඳ සරල ලිපි.</p><a class="more" href="#knowledge" data-si="දැනුම සොයන්න →" data-en="Discover →" data-ta="அறிய →">දැනුම සොයන්න →</a></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="soft" id="exams">
+    <div class="container">
+      <div class="section-head"><div><h2 data-si="ඔබේ විභාගයට සූදානම් වෙන්න" data-en="Get ready for your exams" data-ta="உங்கள் தேர்வுகளுக்குத் தயாராகுங்கள்">ඔබේ විභාගයට සූදානම් වෙන්න</h2><p class="sub" data-si="ඔබට අදාළ අධ්‍යයන මට්ටම තෝරන්න." data-en="Choose the study level that suits you." data-ta="உங்களுக்கான கல்வி நிலையைத் தேர்ந்தெடுக்கவும்.">ඔබට අදාළ අධ්‍යයන මට්ටම තෝරන්න.</p></div></div>
+      <div class="exam-grid">
+        <div class="exam"><div><h3>G.C.E. O/L</h3><p data-si="විෂයයන්, ප්‍රශ්න පත්‍ර සහ සටහන්." data-en="Subjects, past papers and study notes." data-ta="பாடங்கள், வினாத்தாள்கள் மற்றும் குறிப்புகள்.">විෂයයන්, ප්‍රශ්න පත්‍ර සහ සටහන්.</p></div><span class="pill">GRADE 10–11</span></div>
+        <div class="exam"><div><h3>G.C.E. A/L</h3><p data-si="විෂය ධාරා අනුව අධ්‍යයන සම්පත්." data-en="Study resources for each subject stream." data-ta="ஒவ்வொரு பாடப் பிரிவிற்குமான கற்றல் வளங்கள்.">විෂය ධාරා අනුව අධ්‍යයන සම්පත්.</p></div><span class="pill">GRADE 12–13</span></div>
+      </div>
+      <div class="notice" data-si="සටහන: මෙය මුල් homepage ආකෘතියයි. ප්‍රශ්න පත්‍ර සහ PDF ගොනු එකතු කළ පසු සබැඳි ක්‍රියාත්මක වේ." data-en="Note: This is the first homepage prototype. Paper and PDF links will work once real resources are added." data-ta="குறிப்பு: இது முதல் முகப்புப் பக்க மாதிரி. உண்மையான வளங்கள் சேர்க்கப்பட்ட பிறகு வினாத்தாள் மற்றும் PDF இணைப்புகள் செயல்படும்.">සටහන: මෙය මුල් homepage ආකෘතියයි. ප්‍රශ්න පත්‍ර සහ PDF ගොනු එකතු කළ පසු සබැඳි ක්‍රියාත්මක වේ.</div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer" id="about">
+  <div class="container foot">
+    <div><a class="brand" href="#">Edu<span>Nova</span></a><p data-si="ඉගෙනගන්න. දියුණු වෙන්න. ජයගන්න." data-en="Learn. Grow. Achieve." data-ta="கற்றுக்கொள்ளுங்கள். வளருங்கள். சாதியுங்கள்.">ඉගෙනගන්න. දියුණු වෙන්න. ජයගන්න.</p></div>
+    <p>© 2027 EduNova. <span data-si="සියලු හිමිකම් ඇවිරිණි." data-en="All rights reserved." data-ta="அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.">සියලු හිමිකම් ඇවිරිණි.</span></p>
+  </div>
+</footer>
+<script>
+  const languagePicker = document.getElementById('language');
+  languagePicker.addEventListener('change', () => {
+    const lang = languagePicker.value;
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-' + lang + ']').forEach(el => {
+      el.textContent = el.getAttribute('data-' + lang);
+    });
+  });
+</script>
+</body>
+</html>
